@@ -13,6 +13,7 @@ Made for my family and me · free for everyone. No account · no ads · no track
 | [Learn Sewing](https://learn-sewing.famarch.com/) | Sew your own clothes at home, alone. |
 | [Learn Carpentry](https://learn-carpentry.famarch.com/) | Make door frames, doors, kitchen cabinets, wardrobes and furniture at home. |
 | [Learn AI Engineering](https://learn-ai-engineering.famarch.com/) | Use AI coding agents like an engineer. |
+| [Learn ESP32](https://learn-esp32.famarch.com/) | Build real devices with the ESP32 microcontroller and Rust: lessons, labs and 8 projects. |
 | [Learn Japanese](https://learn-japanese.famarch.com/) | Japanese like a game, from hiragana and katakana to the main grammar of JLPT N3. |
 | [Sun and Moon Clock](https://sun-moon-clock.famarch.com/) | An analog clock for the mornings and the bedtime of a child. |
 | [A family planner](https://family-planner.famarch.com/) | The chores, the house projects and a weekly check-in of a family. |
