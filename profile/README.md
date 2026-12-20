@@ -17,6 +17,7 @@ Made for my family and me · free for everyone. No account · no ads · no track
 | [Learn Japanese](https://learn-japanese.famarch.com/) | Japanese like a game, from hiragana and katakana to the main grammar of JLPT N3. |
 | [Sun and Moon Clock](https://sun-moon-clock.famarch.com/) | An analog clock for the mornings and the bedtime of a child. |
 | [A family planner](https://family-planner.famarch.com/) | The chores, the house projects and a weekly check-in of a family. |
+| [Learn Cyprus History](https://learn-cyprus-history.famarch.com/) | The history of Cyprus with sources, from the first human traces to 1960; arts and ideas to today. All texts are AI-generated. |
 
 **Ideas and questions:** [open the board](https://github.com/famarch/community/discussions). Ask for an app or a feature, and vote for other ideas.
 
