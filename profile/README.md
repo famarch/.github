@@ -18,6 +18,7 @@ Made for my family and me · free for everyone. No account · no ads · no track
 | [Sun and Moon Clock](https://sun-moon-clock.famarch.com/) | An analog clock for the mornings and the bedtime of a child. |
 | [A family planner](https://family-planner.famarch.com/) | The chores, the house projects and a weekly check-in of a family. |
 | [Learn Cyprus History](https://learn-cyprus-history.famarch.com/) | The history of Cyprus with sources, from the first human traces to 1960; arts and ideas to today. All texts are AI-generated. |
+| [Follow Your Own Path](https://follow-your-own-path.famarch.com/) | Write stories in which the reader chooses the way, and read them on a tablet or phone. |
 
 **Ideas and questions:** [open the board](https://github.com/famarch/community/discussions). Ask for an app or a feature, and vote for other ideas.
 
